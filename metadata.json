@@ -1,0 +1,6 @@
+{
+  "name": "LUXORA – The Art of Modern Shopping",
+  "description": "A luxury modern e-commerce storefront featuring curated fashion, electronics, accessories, and lifestyle collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
